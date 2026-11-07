@@ -195,6 +195,6 @@ PRODUCT_PACKAGES += \
 
 # Shim
 PRODUCT_PACKAGES += \
-    libcodec2_hidl_shim.vendor
+    libcodec2_hidl_shim
 endif
 
