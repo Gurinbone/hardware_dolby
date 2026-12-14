@@ -160,8 +160,7 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     libdlbpreg \
     libstagefright_foundation-atmos \
-    libdlbvol \
-    vendor.dolby.hardware.dms@2.0-atmos.so
+    libdlbvol
 
 ifeq ($(TARGET_INCLUDES_DolbyVision),true)
 # Dolby vision Proprietary blobs
