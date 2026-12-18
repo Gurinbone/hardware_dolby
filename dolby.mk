@@ -71,7 +71,8 @@ PRODUCT_SYSTEM_EXT_PROPERTIES += \
        ro.audio.spatializer_enabled=true \
        ro.audio.spatializer_transaural_enabled_default=false \
        ro.audio.stereo_spatialization_enabled=true \
-       persist.vendor.audio.spatializer.speaker_enabled=false
+       persist.vendor.audio.spatializer.speaker_enabled=false \
+       audio.spatializer.effect.util_clamp_min=300
 
 # Dolby Spatial Audio Proprietary blobs
 PRODUCT_PACKAGES += \
